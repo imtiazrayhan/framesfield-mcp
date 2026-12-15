@@ -1,11 +1,21 @@
 # framesfield-mcp
 
+[![framesfield-mcp MCP server](https://glama.ai/mcp/servers/imtiazrayhan/framesfield-mcp/badges/score.svg)](https://glama.ai/mcp/servers/imtiazrayhan/framesfield-mcp)
+
 Zero-dependency **Model Context Protocol (MCP) server** and **CLI** exposing FramesField's audited AI creative model specs, API pricing math, commercial license screener, and raw `SKILL.md` / ComfyUI / MCP payloads over local stdio.
 
+- **Glama MCP Listing:** `https://glama.ai/mcp/servers/imtiazrayhan/framesfield-mcp`
 - **Official MCP Registry:** `io.github.imtiazrayhan/framesfield-mcp` (`https://registry.modelcontextprotocol.io/v0/servers?search=framesfield`)
 - **npm Package:** `https://www.npmjs.com/package/framesfield-mcp`
 - **Public Skills & ComfyUI Library:** `https://github.com/imtiazrayhan/framesfield-library`
 - **Docs & Public JSON API:** `https://framesfield.com/developers`
+
+## Try on Glama
+
+You can inspect `framesfield-mcp` before installing it on its [Glama MCP server listing](https://glama.ai/mcp/servers/imtiazrayhan/framesfield-mcp):
+
+- browse all 5 exposed tools and check its quality score
+- test the server online using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Register in Your Coding Agent
 
