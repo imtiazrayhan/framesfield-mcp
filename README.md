@@ -1,5 +1,7 @@
 # framesfield-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-imtiazrayhan-framesfield-mcp-3eb07ec4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-imtiazrayhan-framesfield-mcp-3eb07ec4)
+
 [![framesfield-mcp MCP server](https://glama.ai/mcp/servers/imtiazrayhan/framesfield-mcp/badges/score.svg)](https://glama.ai/mcp/servers/imtiazrayhan/framesfield-mcp)
 
 Zero-dependency **Model Context Protocol (MCP) server** and **CLI** exposing FramesField's audited AI creative model specs, API pricing math, commercial license screener, and raw `SKILL.md` / ComfyUI / MCP payloads over local stdio.
