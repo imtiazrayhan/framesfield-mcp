@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.imtiazrayhan/framesfield-mcp",
+  "title": "FramesField — AI Creative Specs, Pricing & License MCP",
+  "description": "Audited AI video, image, audio & 3D specs, API pricing math, license checks & raw SKILL.md assets.",
+  "websiteUrl": "https://framesfield.com/developers",
+  "repository": {
+    "url": "https://github.com/imtiazrayhan/framesfield-mcp",
+    "source": "github"
+  },
+  "version": "1.0.2",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "framesfield-mcp",
+      "version": "1.0.2",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FRAMESFIELD_API_BASE",
+          "description": "Optional override for the public read-only JSON API host (defaults to https://framesfield.com).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

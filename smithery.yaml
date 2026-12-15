@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apiBase:
+        type: string
+        default: "https://framesfield.com"
+        description: "Optional FramesField API base URL (defaults to https://framesfield.com)."
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "framesfield-mcp"],
+      env: config.apiBase ? { FRAMESFIELD_API_BASE: config.apiBase } : {}
+    })

@@ -1,0 +1,52 @@
+{
+  "name": "framesfield-mcp",
+  "version": "1.0.2",
+  "mcpName": "io.github.imtiazrayhan/framesfield-mcp",
+  "description": "Zero-dependency MCP server and CLI giving AI coding agents live access to FramesField's audited AI creative model specs, API pricing math, commercial license screener, and raw SKILL.md payloads.",
+  "type": "module",
+  "license": "MIT",
+  "author": "FramesField <hello@framesfield.com> (https://framesfield.com)",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "framesfield-mcp": "bin/framesfield-mcp.mjs",
+    "framesfield": "bin/framesfield.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node ./bin/framesfield-mcp.mjs",
+    "test": "node ./test.mjs",
+    "prepublishOnly": "node ./test.mjs",
+    "inspect": "npx @modelcontextprotocol/inspector node ./bin/framesfield-mcp.mjs"
+  },
+  "bugs": {
+    "url": "https://github.com/imtiazrayhan/framesfield-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "framesfield",
+    "ai-video",
+    "ai-image",
+    "pricing",
+    "licensing",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "homepage": "https://framesfield.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imtiazrayhan/framesfield-mcp.git"
+  }
+}
